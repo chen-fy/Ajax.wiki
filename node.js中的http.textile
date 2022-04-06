@@ -36,7 +36,7 @@ server2.on('request',function(req,res){
     let Content = '404 Not found!'
     //3 判断用户请求是否为 / 或 /index.html首页
     if(url === '/' || url === '/index.html'){
-        Content = '<h1>首页</h1>';
+        Content = '首页';
         res.end(Content);}
     //4 判断用户请求是否为 /about.html
     else if(url === '/about.html'){
