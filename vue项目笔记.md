@@ -23,7 +23,7 @@ REDADME.md：说明性文件
 2.1 项目运行起来时，浏览器自动打开
 ---package.json文件
 "scripts": {
-    "serve": "vue-cli-service serve --open",
+    "serve": "vue-cli-service serve --open",//--open运行项目时自动打开网页
     "build": "vue-cli-service build",
     "lint": "vue-cli-service lint"
   }
@@ -73,6 +73,7 @@ npm i --save less less-loader@5
 -引入
 -注册
 -使用
+
 
 5 组件路由的搭建
 vue-router
